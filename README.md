@@ -23,6 +23,7 @@
 | [0287-find-the-duplicate-number](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0560-subarray-sum-equals-k) |
+| [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -32,6 +33,7 @@
 | [0169-majority-element](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0560-subarray-sum-equals-k) |
+| [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
 | [1796-second-largest-digit-in-a-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
@@ -123,4 +125,8 @@
 | [0048-rotate-image](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0073-set-matrix-zeroes) |
+## Sliding Window
+|  |
+| ------- |
+| [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
