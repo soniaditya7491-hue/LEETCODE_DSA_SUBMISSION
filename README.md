@@ -24,6 +24,7 @@
 | [0485-max-consecutive-ones](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
+| [1004-max-consecutive-ones-iii](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1004-max-consecutive-ones-iii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -46,6 +47,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0287-find-the-duplicate-number) |
+| [1004-max-consecutive-ones-iii](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1004-max-consecutive-ones-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -119,6 +121,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0560-subarray-sum-equals-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1004-max-consecutive-ones-iii) |
 ## Matrix
 |  |
 | ------- |
@@ -129,4 +132,5 @@
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
+| [1004-max-consecutive-ones-iii](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
