@@ -33,6 +33,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0268-missing-number) |
+| [0424-longest-repeating-character-replacement](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
 | [1796-second-largest-digit-in-a-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1796-second-largest-digit-in-a-string) |
@@ -63,6 +64,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0125-valid-palindrome) |
+| [0424-longest-repeating-character-replacement](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0424-longest-repeating-character-replacement) |
 | [1796-second-largest-digit-in-a-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
 |  |
@@ -131,6 +133,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
