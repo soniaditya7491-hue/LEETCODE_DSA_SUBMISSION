@@ -9,13 +9,16 @@ class Solution {
     }
     public boolean isPalindrome(String s) 
     {
+        s=s.toUpperCase();
         int left = 0;
         int right=s.length()-1;
         
         while(left<right)
         {
-        char leftEle=Character.toUpperCase(s.charAt(left));
-        char rightEle=Character.toUpperCase(s.charAt(right));
+        // char leftEle=Character.toUpperCase(s.charAt(left));
+        // char rightEle=Character.toUpperCase(s.charAt(right));
+         char leftEle=s.charAt(left);
+         char rightEle=s.charAt(right);
         if(isNotAlphaNumeric(leftEle))
         {  
             left++;continue;
