@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0014-longest-common-prefix) |
 | [0031-next-permutation](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0053-maximum-subarray) |
@@ -64,6 +65,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0125-valid-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0567-permutation-in-string) |
@@ -140,4 +142,8 @@
 | [0567-permutation-in-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1004-max-consecutive-ones-iii) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
