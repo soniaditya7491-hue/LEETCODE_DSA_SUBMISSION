@@ -37,6 +37,7 @@
 | [0242-valid-anagram](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0424-longest-repeating-character-replacement) |
+| [0451-sort-characters-by-frequency](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
@@ -65,6 +66,7 @@
 | [0169-majority-element](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0268-missing-number) |
+| [0451-sort-characters-by-frequency](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0451-sort-characters-by-frequency) |
 ## String
 |  |
 | ------- |
@@ -74,6 +76,7 @@
 | [0205-isomorphic-strings](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0424-longest-repeating-character-replacement) |
+| [0451-sort-characters-by-frequency](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0567-permutation-in-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
@@ -110,6 +113,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0169-majority-element) |
+| [0451-sort-characters-by-frequency](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0451-sort-characters-by-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -152,4 +156,12 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0014-longest-common-prefix) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
