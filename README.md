@@ -33,6 +33,7 @@
 | [0073-set-matrix-zeroes](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0560-subarray-sum-equals-k) |
@@ -68,6 +69,7 @@
 | [0008-string-to-integer-atoi](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0205-isomorphic-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0567-permutation-in-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1796-second-largest-digit-in-a-string) |
