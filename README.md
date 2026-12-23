@@ -30,6 +30,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0169-majority-element) |
@@ -70,6 +71,7 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0008-string-to-integer-atoi](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0020-valid-parentheses) |
@@ -149,6 +151,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
