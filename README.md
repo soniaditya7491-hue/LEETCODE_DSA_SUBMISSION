@@ -30,6 +30,7 @@
 | [0704-binary-search](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1004-max-consecutive-ones-iii) |
+| [1051-height-checker](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1051-height-checker) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -76,6 +77,7 @@
 | [0242-valid-anagram](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0451-sort-characters-by-frequency) |
+| [1051-height-checker](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1051-height-checker) |
 ## String
 |  |
 | ------- |
@@ -184,4 +186,12 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0020-valid-parentheses) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
