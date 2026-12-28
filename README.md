@@ -96,6 +96,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0011-container-with-most-water) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0125-valid-palindrome) |
@@ -194,4 +195,8 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/1051-height-checker) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
