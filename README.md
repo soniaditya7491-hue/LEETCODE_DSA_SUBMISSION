@@ -75,6 +75,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0268-missing-number) |
@@ -104,6 +105,7 @@
 | [0088-merge-sorted-array](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0234-palindrome-linked-list) |
@@ -129,6 +131,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -209,10 +212,15 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0234-palindrome-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0234-palindrome-linked-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/soniaditya7491-hue/LEETCODE_DSA_SUBMISSION/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
